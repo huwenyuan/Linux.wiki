@@ -1,4 +1,4 @@
-####Set environment variable
+####$ Set environment variable
 * **For single user:**
 
   `vi ~/.bash_profile`
@@ -15,7 +15,7 @@ To make it effect:
 
   `source /etc/profile`
 
-####Install OpenJDK on Ubuntu
+####$ Install OpenJDK on Ubuntu
   `sudo apt-get install default-jre`
 
   `sudo apt-get install default-jdk`
