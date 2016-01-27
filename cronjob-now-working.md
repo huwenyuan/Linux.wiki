@@ -23,7 +23,7 @@ Run `crontab -e`, the result is
 */2 * * * * nms /bin/sh /usr/cad/watchdog/watchdog-TSY.sh
 ```
 
-Open `/var/log/cron', the log showing:
+Open `/var/log/cron`, the log showing:
 ```
 Jan 27 01:00:00 localhost CROND[7930]: (nms) CMD (nms /bin/sh /usr/cad/watchdog/watchdog-TSY.sh)
 ```
