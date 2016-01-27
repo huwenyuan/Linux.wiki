@@ -35,3 +35,5 @@ To add username in sudoers file, open `/etc/sudoers`, add following line:
 
 `username       ALL=(ALL:ALL) ALL`
 
+####$Check system and process status
+`top`
