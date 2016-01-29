@@ -2,11 +2,12 @@
 
 1. Uninstall CentOS 6.5 built-in MySQL (version 5.1):
 
-`# yum remove mysql mysql-*`
+	`# yum remove mysql mysql-*`
 
 2. Add EPEL and REMI repository:
 
 	`# rpm -Uvh http://dl.fedoraproject.org/pub/epel/6/i386/epel-release-6-8.noarch.rpm`
+
 	`# rpm -Uvh http://rpms.famillecollet.com/enterprise/remi-release-6.rpm`
 
 3. Install MySQL server:
@@ -42,37 +43,30 @@ The following MySQL libraries (v5.5) will be installed by the above steps:
 	* MySQL-client-5.6.28-1.el6.i686.rpm
 2. Install `MySQL-shared-compact`, it compatible with CentOS existing `mysql-libs` thus will not show error in next step.
 
-	`rpm -ivh MySQL-shared-compact-5.6.28-1.el6.i686.rpm`
+	`# rpm -ivh MySQL-shared-compact-5.6.28-1.el6.i686.rpm`
 
 3. Remove existing `mysql-libs`:
 
-	`rpm -e mysql-libs.i686`
+	`# rpm -e mysql-libs.i686`
 
 4. Install MySQL Server:
 
-	`rpm -ivh MySQL-server-5.6.28-1.el6.i686.rpm`
+	`# rpm -ivh MySQL-server-5.6.28-1.el6.i686.rpm`
 
 5. Install MySQL Client:
 
-	`rpm -ivh MySQL-client-5.6.28-1.el6.i686.rpm`
+	`# rpm -ivh MySQL-client-5.6.28-1.el6.i686.rpm`
 
 6. Change root password:
-
-	`# service mysql stop`
-
-	`# mysqld_safe --skip-grant-tables &`
-
-	`# mysql -u root`
-
-	`>use mysql;`
-
-	`>update user set password=PASSWORD('root') where user='root';`
-
-	`>flush privileges;`
-
-	`>quit`
-
-	`# service mysql start`
-
+	```
+	# service mysql stop
+	# mysqld_safe --skip-grant-tables &
+	# mysql -u root
+	>use mysql;
+	>update user set password=PASSWORD('root') where user='root';
+	>flush privileges;
+	>quit
+	# service mysql start
+	```
 
  
